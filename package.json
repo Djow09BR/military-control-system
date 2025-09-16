@@ -1,0 +1,17 @@
+{
+  "name": "military-control-system",
+  "version": "1.0.0",
+  "description": "Sistema de Controle Militar com QR Code",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "keywords": ["military", "control", "qr-code"],
+  "author": "Sistema Militar",
+  "license": "MIT"
+}

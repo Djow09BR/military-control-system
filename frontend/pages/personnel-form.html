@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar Militar - Sistema de Controle Militar</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/forms.css">
+</head>
+<body data-theme="light">
+    <div id="app" class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-left">
+                <button id="sidebarToggle" class="btn btn-outline-light btn-sm me-3">
+                    <i class="bi bi-list"></i>
+                </button>
+                <h1 class="app-title mb-0">
+                    <i class="bi bi-shield-check me-2"></i>
+                    Sistema de Controle Militar
+                </h1>
+            </div>
+            <div class="header-right">
+                <div class="user-info me-3">
+                    <span id="userWelcome" class="text-light"></span>
+                </div>
+                <button id="themeToggle" class="btn btn-outline-light btn-sm me-2">
+                    <i class="bi bi-moon"></i>
+                </button>
+                <button id="logoutBtn" class="btn btn-outline-light btn-sm">
+                    <i class="bi bi-box-arrow-right"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Sidebar -->
+        <aside id="sidebar" class="sidebar">
+            <nav class="sidebar-nav">
+                <ul class="nav flex-column">
+                    <li class="nav-item">
+                        <a href="dashboard.html" class="nav-link">
+                            <i class="bi bi-speedometer2"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="personnel-form.html" class="nav-link active">
+                            <i class="bi bi-person-plus"></i>
+                            <span>Cadastrar Militar</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="personnel-list.html" class="nav-link">
+                            <i class="bi bi-people"></i>
+                            <span>Lista de Militares</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="qr-scanner.html" class="nav-link">
+                            <i class="bi bi-qr-code-scan"></i>
+                            <span>Scanner QR</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="reports.html" class="nav-link">
+                            <i class="bi bi-graph-up"></i>
+                            <span>Relatórios</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="fade-in">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="mb-0"><i class="bi bi-person-plus me-2"></i>Cadastrar Novo Militar</h5>
+                    </div>
+                    <div class="card-body">
+                        <form id="personnelForm">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Nome Completo</label>
+                                    <input type="text" class="form-control" name="name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Posto/Graduação</label>
+                                    <select class="form-control" name="rank" required>
+                                        <option value="">Selecione...</option>
+                                        <option value="Soldado">Soldado</option>
+                                        <option value="Cabo">Cabo</option>
+                                        <option value="Sargento">Sargento</option>
+                                        <option value="Tenente">Tenente</option>
+                                        <option value="Capitão">Capitão</option>
+                                        <option value="Major">Major</option>
+                                        <option value="Coronel">Coronel</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Matrícula</label>
+                                    <input type="text" class="form-control" name="registration" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Unidade</label>
+                                    <input type="text" class="form-control" name="unit" required>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">CPF</label>
+                                    <input type="text" class="form-control" name="cpf" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Data de Nascimento</label>
+                                    <input type="date" class="form-control" name="birthDate" required>
+                                </div>
+                            </div>
+                            <div class="d-flex gap-2">
+                                <button type="submit" class="btn btn-military">
+                                    <i class="bi bi-check-lg me-2"></i>Cadastrar Militar
+                                </button>
+                                <a href="personnel-list.html" class="btn btn-outline-secondary">
+                                    <i class="bi bi-list me-2"></i>Ver Lista
+                                </a>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div id="toastContainer" class="toast-container position-fixed top-0 end-0 p-3"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/theme.js"></script>
+    <script src="../js/notifications.js"></script>
+    <script src="../js/qr-generator.js"></script>
+    <script src="../js/personnel-form.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+/* Formulários específicos */
+.form-floating > label {
+  color: var(--text-secondary);
+}
+
+.form-floating > .form-control:focus ~ label,
+.form-floating > .form-control:not(:placeholder-shown) ~ label {
+  color: var(--military-primary);
+}
+
+select.form-control {
+  cursor: pointer;
+}
+
+.input-group .btn {
+  border-color: var(--border-color);
+}
+
+.input-group .form-control:focus {
+  z-index: 3;
+}
+
+/* Validação de formulários */
+.was-validated .form-control:valid {
+  border-color: #28a745;
+}
+
+.was-validated .form-control:invalid {
+  border-color: #dc3545;
+}
+
+.invalid-feedback {
+  color: #dc3545;
+  font-size: 0.875rem;
+}
+
+.valid-feedback {
+  color: #28a745;
+  font-size: 0.875rem;
+}

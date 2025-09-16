@@ -1,0 +1,54 @@
+/* Relatórios específicos */
+.report-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.report-card {
+  text-align: center;
+  padding: 1.5rem;
+  border-radius: 12px;
+  color: white;
+  box-shadow: var(--shadow);
+}
+
+.report-card h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.report-card p {
+  margin: 0;
+  opacity: 0.9;
+}
+
+.movements-table {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.movements-table::-webkit-scrollbar {
+  width: 6px;
+}
+
+.movements-table::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+.movements-table::-webkit-scrollbar-thumb {
+  background: var(--military-accent);
+  border-radius: 3px;
+}
+
+/* Gráficos placeholder */
+.chart-placeholder {
+  background: var(--bg-secondary);
+  border: 2px dashed var(--border-color);
+  border-radius: 8px;
+  padding: 2rem;
+  text-align: center;
+  color: var(--text-secondary);
+}
